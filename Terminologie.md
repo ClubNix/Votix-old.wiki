@@ -7,9 +7,9 @@
 * Liste éligible = une liste pouvant être votée
 * Liste non éligible = une liste affichée mais ne pouvant pas être votée (option grisée)
 * Choix blanc = considéré comme un candidat éligible par le système
-* Invitation = email avec un lien pour voter
-* Lien = un lien pour exprimer
-* Rappel = email avec avec lien pendant l'ouverture du vote
+* Invitation = email avec un lien pour voter, envoyé avant l'ouverture du vote
+* Lien = un lien pour exprimer son vote, ne fonctionne que pendant l'ouverture du vote
+* Rappel = email avec un lien pendant les heures d'ouverture du vote
 * Code de sécurité = code à plusieurs chiffres demandé pour valider le vote, envoyé en même temps que le mail
 * Bulletin de vote = numéro de candidat chiffré associé à un invité, un invité ne peut avoir qu'un seul bulletin de vote
 * Clef privée = Clef utilisée par Votix pour déchiffrer le résultat, seul le BDE dispose de la clef privée, et la récupère durant la procédure d'armement
