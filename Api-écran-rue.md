@@ -9,6 +9,6 @@ Demander à réutiliser l'écran de l'année dernière (pas besoin d'un nouvel �
 
 Demander à changer le logo du BDE par celui du BDE actuel.
 
-L'url reste toujours :
+Vérifier que l'url reste toujours, sinon communiquer la nouvelle URL :
 https://votix.clubnix.fr/live.php
 
