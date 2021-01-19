@@ -29,6 +29,7 @@ apt list --upgradable
 ### Basic server checks
 ```bash
 timedatectl status # verify that date and time are correct
+# if you time is not correct you can fix it using `sudo ntpdate pool.ntp.org`
 sudo iptables -L   # verify that the firewall will allow apache to listen to port 80
 ping 1.1.1.1       # verify that we have outside connectivity, pinging cloudflare
 ```
