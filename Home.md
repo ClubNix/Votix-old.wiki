@@ -6,6 +6,8 @@ Bienvenue sur le wiki Votix !
 
 ## Configuration
 
+[production] [Configure Votix](https://github.com/ClubNix/Votix/wiki/Configuring-Votix)
+
 ## Contributing
 
 [Terminologie](https://github.com/ClubNix/Votix/wiki/Terminologie) utilisée dans le code et la documentation.
