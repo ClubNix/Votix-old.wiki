@@ -90,3 +90,21 @@ VOTIX_START=0
 VOTIX_END=1558317580
 VOTIX_SUPPORT=votix@domain.tld
 ```
+
+## Configure admin password
+
+```bash
+sudo -u votix php bin/console security:encode-password
+```
+
+Copy the encoded password, open this online base64 encoder :
+https://gchq.github.io/CyberChef/#recipe=To_Base64('A-Za-z0-9%2B/%3D')&input=cGFzdGUgeW91ciBwYXNzd29yZCBoZXJl
+
+Paste the whole string like `$argon2id$v=19$m=65536,t=4,p=1$MDRPQXQzVU9jREFTSkl6WQ$AHMT5Rnml93cYZxVKqCm5jHGyNXv7I9xZ9ihOGHaZow`
+
+Write the base64 output to the .env.local
+
+```
+VOTIX_ADMIN_PASSWORD=JGFyZ29uMmlkJHY9MTkkbT02....pYQ09tQQ==
+```
+
