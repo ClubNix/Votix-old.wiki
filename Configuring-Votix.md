@@ -1,7 +1,7 @@
 
 ## Configuring Votix
 
-Most of the votix configuration is done in the file .env.local. On production and development this files overrides default values in `config/services.yaml` and `.env`.
+Most of the votix configuration is done in the file .env.local. On production and development this file overrides default values from `config/services.yaml` and `.env`.
 
 ## Configure secrets
 
