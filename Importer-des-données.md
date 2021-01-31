@@ -31,6 +31,7 @@ Exemple de CSV `/opt/votix/liste-fake.csv`
 
 ```bash
 # import dans l'environnement prod_a
+sudo -u votix APP_ENV=prod_a php bin/console votix:voter:reset
 sudo -u votix APP_ENV=prod_a php bin/console votix:voter:import /opt/votix/liste-fake.csv
 ```
 
