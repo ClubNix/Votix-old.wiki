@@ -1,5 +1,7 @@
 ## Initialiser la base d'un environnement                                      
-                                                     
+
+Faire pour chaque environnement
+                     
 ```                             
 sudo -u votix APP_ENV=prod_a php bin/console cache:clear                 
 sudo -u votix APP_ENV=prod_a php bin/console doctrine:database:create
