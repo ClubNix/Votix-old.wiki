@@ -1,7 +1,9 @@
-
 ```
 # Installer sqlite3
 sudo apt-get install sqlite3
+
+# /!\ Utiliser sudo pour prendre les droits sinon possible d'erreur à l'ecriture
+sudo -u votix [...]
 
 # Vérifier les candidats
 echo 'select * from candidates;'|sqlite3 var/votix.sqlite
