@@ -39,6 +39,8 @@ VOTIX_RESULT_PASSWORD=aFdiTko6ajVTbz10OXpW
 
 ## Configure mailer
 
+⚠️**Warning** : You need to request for production access if you use AWS SES at least one week 
+
 Use this command to generate mailer config :
 
 ```
